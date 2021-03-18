@@ -45,11 +45,11 @@ self.__precacheManifest = [
     "url": "b2a7fcc2-86ed3406b96fcfdba1cb.js"
   },
   {
-    "url": "app-532d67531e5cdc4075c0.js"
+    "url": "app-cc716df228cd8e95534f.js"
   },
   {
     "url": "offline-plugin-app-shell-fallback/index.html",
-    "revision": "6107f46f033a29282eacc5a91d9add5a"
+    "revision": "d2a71ff24d4919ee3c4dfdfd095fb1eb"
   },
   {
     "url": "fetch.umd.js"
@@ -69,7 +69,7 @@ self.__precacheManifest = [
   },
   {
     "url": "page-data/app-data.json",
-    "revision": "fffabfd509fdf3843351c1cb558a41bf"
+    "revision": "9348029d457ad32eb1bfd68be5732b2b"
   },
   {
     "url": "manifest.webmanifest",
@@ -166,7 +166,7 @@ const navigationRoute = new NavigationRoute(async ({ event }) => {
   // Check for resources + the app bundle
   // The latter may not exist if the SW is updating to a new version
   const resources = await idbKeyval.get(`resources:${pathname}`)
-  if (!resources || !(await caches.match(`/pets/app-532d67531e5cdc4075c0.js`))) {
+  if (!resources || !(await caches.match(`/pets/app-cc716df228cd8e95534f.js`))) {
     return await fetch(event.request)
   }
 
