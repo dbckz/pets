@@ -27,13 +27,13 @@ workbox.core.clientsClaim();
  */
 self.__precacheManifest = [
   {
-    "url": "webpack-runtime-ddc05b3476926e324f1b.js"
+    "url": "webpack-runtime-f359adcfdd1ab54da874.js"
   },
   {
     "url": "framework-f600a0dcdbbe2ab3be17.js"
   },
   {
-    "url": "styles.0dadef9b055fe5b697e7.css"
+    "url": "styles.8cefc8e2468e590a1bfd.css"
   },
   {
     "url": "styles-24f8f5af0e19035407c6.js"
@@ -42,14 +42,14 @@ self.__precacheManifest = [
     "url": "f0e45107-b3fb87956e69fc692194.js"
   },
   {
-    "url": "b2a7fcc2-86ed3406b96fcfdba1cb.js"
+    "url": "6746aed0-17082d38049ad2045e8c.js"
   },
   {
-    "url": "app-902715c75267044ac7b1.js"
+    "url": "app-e7a6af64786d438888e1.js"
   },
   {
     "url": "offline-plugin-app-shell-fallback/index.html",
-    "revision": "6569b99ead1137ec79fa40d8783d9521"
+    "revision": "2d4632093646ed69534077999cfb5912"
   },
   {
     "url": "fetch.umd.js"
@@ -69,7 +69,7 @@ self.__precacheManifest = [
   },
   {
     "url": "page-data/app-data.json",
-    "revision": "d53bb94a0c50025e5c917151ae6bffa6"
+    "revision": "6080591029bcb27ce19fa945a799ecaa"
   },
   {
     "url": "manifest.webmanifest",
@@ -166,7 +166,7 @@ const navigationRoute = new NavigationRoute(async ({ event }) => {
   // Check for resources + the app bundle
   // The latter may not exist if the SW is updating to a new version
   const resources = await idbKeyval.get(`resources:${pathname}`)
-  if (!resources || !(await caches.match(`/pets/app-902715c75267044ac7b1.js`))) {
+  if (!resources || !(await caches.match(`/pets/app-e7a6af64786d438888e1.js`))) {
     return await fetch(event.request)
   }
 
