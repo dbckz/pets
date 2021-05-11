@@ -1,15 +1,21 @@
 # Sidebar navigation
-- label: Home
+- label: About
   link: /
-- label: PETs Adoption Guide
+- label: Adopting PETs
   items:
+    - label: PETs Adoption Guide
+      link: /adoption-guide
     - label: Repository of Use Cases
       link: /repository
+- label: Further information
+  items:
     - label: Glossary
       link: /glossary
-    - label: Future work
+    - label: Additional Resources
+      link: /additional-resources
+    - label: Future Work
       link: /future-work
-- label: Privacy policy
+- label: Privacy
   items:
     - label: Cookie Policy
       link: /cookie-policy
