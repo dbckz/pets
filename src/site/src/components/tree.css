@@ -31,7 +31,6 @@
 
 .mitch-d3-tree.boxed-tree.default .node.depth-odd .body-group .body-box {
   stroke: #00a886;
-  padding: 100px;
 }
 
 .mitch-d3-tree.boxed-tree.default .node.depth-result .body-group .body-box {
