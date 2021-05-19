@@ -4,7 +4,7 @@ function getHierarchicalData() {
     name: "Q1",
     type: "Root",
     description:
-      "Which of the following best desscribes your intended use of data?",
+      "Which of the following best describes your intended use of data?",
     children: [
       {
         id: 2,
