@@ -4,21 +4,21 @@ function getHierarchicalData() {
     name: "Q1",
     type: "Root",
     description:
-      "Which of the following best matches your intended use of data?",
+      "Which of the following best desscribes your intended use of data?",
     children: [
       {
         id: 2,
         name: "A1-1",
         type: "Type",
         description:
-          "You hold the data and want to outsource / share the data to a third party / user",
+          "You hold the data and want to share it, or outsource the processing of it, to external parties / users",
         children: [
           {
             id: 3,
             name: "Q2",
             type: "Family",
             description:
-              "Do you need to make available the raw data, or make available insights / generalisations derived from the data?",
+              "Do you need to make available the raw data, or could you instead share insights derived from the data?",
             children: [
               {
                 id: 4,
@@ -67,14 +67,14 @@ function getHierarchicalData() {
                                         description: "Yes",
                                         children: [
                                           {
-                                            id: 15,
+                                            id: 16,
                                             name: "RESULT",
                                             type: "Organism",
                                             description:
-                                              "Homomorphic encryption. Click for further information.",
+                                              "You should consider trusted execution environments. Click for further information.",
                                             link:
-                                              "/pets/homomorphic-encryption", // annoyingly there's some dodgy path stuff that means prod and dev links need to be changed here manually. Technical debt!
-                                            // link: "/homomorphic-encryption"
+                                              "/pets/trusted-execution-environments", // annoyingly there's some dodgy path stuff that means prod and dev links need to be changed here manually. Technical debt!
+                                            // link: "trusted-execution-environments",
                                             children: [],
                                           },
                                         ],
@@ -86,14 +86,14 @@ function getHierarchicalData() {
                                         description: "No",
                                         children: [
                                           {
-                                            id: 16,
+                                            id: 15,
                                             name: "RESULT",
                                             type: "Organism",
                                             description:
-                                              "Trusted execution environment. Click for further information.",
+                                              "Homomorphic encryption. Click for further information.",
                                             link:
-                                              "/pets/trusted-execution-environments", // annoyingly there's some dodgy path stuff that means prod and dev links need to be changed here manually. Technical debt!
-                                            // link: "trusted-execution-environments",
+                                              "/pets/homomorphic-encryption", // annoyingly there's some dodgy path stuff that means prod and dev links need to be changed here manually. Technical debt!
+                                            // link: "/homomorphic-encryption"
                                             children: [],
                                           },
                                         ],
@@ -113,7 +113,7 @@ function getHierarchicalData() {
                                     name: "RESULT",
                                     type: "Organism",
                                     description:
-                                      "Data sharing agreement. Click for further information.",
+                                      "You should consider establishing a data sharing agreement. Click for further information.",
                                     link: "/pets/data-sharing-agreement", // annoyingly there's some dodgy path stuff that means prod and dev links need to be changed here manually. Technical debt!
                                     // link: "/data-sharing-agreement",
                                     children: [],
@@ -136,7 +136,7 @@ function getHierarchicalData() {
                             name: "RESULT",
                             type: "Organism",
                             description:
-                              "De-identification. Click for further infrormation.",
+                              "You should consider using de-identification techniques. Click for further infrormation.",
                             link: "/pets/de-identification", // annoyingly there's some dodgy path stuff that means prod and dev links need to be changed here manually. Technical debt!
                             // link: "/de-identification",
                             children: [],
@@ -151,17 +151,52 @@ function getHierarchicalData() {
                 id: 5,
                 name: "A2-2",
                 type: "Organism",
-                description: "Insights / generalisations",
+                description: "Insights from the data",
                 children: [
                   {
-                    id: 18,
-                    name: "RESULT",
+                    id: 987,
+                    name: "QN",
                     type: "Organism",
                     description:
-                      "Differential privacy. Click for further information.",
-                    link: "/pets/differential-privacy", // annoyingly there's some dodgy path stuff that means prod and dev links need to be changed here manually. Technical debt!
-                    // link: "/differential-privacy",
-                    children: [],
+                      "Is the data such that generalisations can be made over a population?",
+                    children: [
+                      {
+                        id: 986,
+                        name: "AN-1",
+                        type: "Organism",
+                        description: "Yes",
+                        children: [
+                          {
+                            id: 18,
+                            name: "RESULT",
+                            type: "Organism",
+                            description:
+                              "You should consider differential privacy. Click for further information.",
+                            link: "/pets/differential-privacy", // annoyingly there's some dodgy path stuff that means prod and dev links need to be changed here manually. Technical debt!
+                            // link: "/differential-privacy",
+                            children: [],
+                          },
+                        ],
+                      },
+                      {
+                        id: 985,
+                        name: "AN-2",
+                        type: "Organism",
+                        description: "No",
+                        children: [
+                          {
+                            id: 934,
+                            name: "RESULT",
+                            type: "Organism",
+                            description:
+                              "You should consider establishing a data sharing agreement. Click for further information.",
+                            link: "/pets/data-sharing-agreement", // annoyingly there's some dodgy path stuff that means prod and dev links need to be changed here manually. Technical debt!
+                            // link: "/differential-privacy",
+                            children: [],
+                          },
+                        ],
+                      },
+                    ],
                   },
                 ],
               },
@@ -173,7 +208,8 @@ function getHierarchicalData() {
         id: 19,
         name: "A1-2",
         type: "Type",
-        description: "You want to leverage data held by other parties / users",
+        description:
+          "You want to leverage data held by other parties / users, or use data held by others in combination with your own",
         children: [
           {
             id: 20,
@@ -206,7 +242,7 @@ function getHierarchicalData() {
                             name: "RESULT",
                             type: "Organism",
                             description:
-                              "Federated learning. Click for further information.",
+                              "You should consider federated learning. Click for further information.",
                             link: "/pets/federated-learning", // annoyingly there's some dodgy path stuff that means prod and dev links need to be changed here manually. Technical debt!
                             // link: "/federated-learning",
                             children: [],
@@ -237,7 +273,7 @@ function getHierarchicalData() {
                                     name: "RESULT",
                                     type: "Organism",
                                     description:
-                                      "Data minimisation. Click for further information.",
+                                      "You should minimise the data you are sharing. Click for further information.",
                                     link: "/pets/data-minimisation", // annoyingly there's some dodgy path stuff that means prod and dev links need to be changed here manually. Technical debt!
                                     // link: "/data-minimisation",
                                     children: [],
@@ -255,7 +291,7 @@ function getHierarchicalData() {
                                     name: "RESULT",
                                     type: "Organism",
                                     description:
-                                      "De-identification. Click for further information.",
+                                      "You should consider using de-identification techniques. Click for further information.",
                                     link: "/pets/de-identification", // annoyingly there's some dodgy path stuff that means prod and dev links need to be changed here manually. Technical debt!
                                     // link: "/de-identification",
                                     children: [],
@@ -281,7 +317,7 @@ function getHierarchicalData() {
                     name: "RESULT",
                     type: "Organism",
                     description:
-                      "Federated analytics. Click for further information.",
+                      "You should consider federated analytics. Click for further information.",
                     link: "/pets/federated-analytics", // annoyingly there's some dodgy path stuff that means prod and dev links need to be changed here manually. Technical debt!
                     // link: "/federated-analytics",
                     children: [],
