@@ -13,20 +13,6 @@ export default function AdoptionGuideRepositoryTable(props) {
         disableFilters: true,
         minWidth: 150,
       },
-      // {
-      //   Header: "Sector",
-      //   accessor: "sector",
-      //   Filter: SelectColumnFilter,
-      //   filter: "includes",
-      //   minWidth: 200,
-      // },
-      // {
-      //   Header: "Location",
-      //   accessor: "country",
-      //   Filter: SelectColumnFilter,
-      //   filter: "includes",
-      //   minWidth: 200,
-      // },
       {
         Header: "Description",
         accessor: "description",
@@ -35,89 +21,6 @@ export default function AdoptionGuideRepositoryTable(props) {
         textAlign: "justify",
         fontSize: "12px",
       },
-      // {
-      //   Header: "Stage of development",
-      //   accessor: "stage-of-dev",
-      //   Filter: SelectColumnFilter,
-      //   filter: "includes",
-      //   minWidth: 200,
-      // },
-      // {
-      //   Header: "PETs used",
-      //   accessor: "pets1",
-      //   Cell: ({ row }) => (
-      //     <div>
-      //       <p>
-      //         <a
-      //           href={
-      //             row.original.pets1 === "Homomorphic Encryption"
-      //               ? "/pets/glossary#homomorphic-encryption"
-      //               : row.original.pets1 === "Trusted Execution Environment"
-      //               ? "/pets/glossary#trusted-execution-environments"
-      //               : row.original.pets1 === "Multi-party Computation"
-      //               ? "/pets/glossary#multi-party-computation"
-      //               : row.original.pets1 === "Federated Analytics"
-      //               ? "/pets/glossary#federated-analytics"
-      //               : row.original.pets1 === "Differential Privacy"
-      //               ? "/pets/glossary#differential-privacy"
-      //               : row.original.pets1 === "De-identification techniques"
-      //               ? "/pets/glossary#de-identification-techniques"
-      //               : null
-      //           }
-      //         >
-      //           {row.original.pets1}
-      //         </a>
-      //       </p>
-      //       <p>
-      //         <a
-      //           href={
-      //             row.original.pets2 === "Homomorphic Encryption"
-      //               ? "/pets/glossary#homomorphic-encryption"
-      //               : row.original.pets2 === "Trusted Execution Environment"
-      //               ? "/pets/glossary#trusted-execution-environments"
-      //               : row.original.pets2 === "Multi-party Computation"
-      //               ? "/pets/glossary#multi-party-computation"
-      //               : row.original.pets2 === "Federated Analytics"
-      //               ? "/pets/glossary#federated-analytics"
-      //               : row.original.pets2 === "Differential Privacy"
-      //               ? "/pets/glossary#differential-privacy"
-      //               : row.original.pets2 === "De-identification techniques"
-      //               ? "/pets/glossary#de-identification-techniques"
-      //               : null
-      //           }
-      //         >
-      //           {row.original.pets2}
-      //         </a>
-      //       </p>
-      //       <p>
-      //         <a
-      //           href={
-      //             row.original.pets3 === "Homomorphic Encryption"
-      //               ? "/pets/glossary#homomorphic-encryption"
-      //               : row.original.pets3 === "Trusted Execution Environment"
-      //               ? "/pets/glossary#trusted-execution-environments"
-      //               : row.original.pets3 === "Multi-party Computation"
-      //               ? "/pets/glossary#multi-party-computation"
-      //               : row.original.pets3 === "Federated Analytics"
-      //               ? "/pets/glossary#federated-analytics"
-      //               : row.original.pets3 === "Differential Privacy"
-      //               ? "/pets/glossary#differential-privacy"
-      //               : row.original.pets3 === "De-identification techniques"
-      //               ? "/pets/glossary#de-identification-techniques"
-      //               : null
-      //           }
-      //         >
-      //           {row.original.pets3}
-      //         </a>
-      //       </p>
-      //     </div>
-      //   ),
-      //   id: "pets1",
-      //   id2: "pets2",
-      //   id3: "pets3",
-      //   minWidth: 250,
-      //   disableFilters: true,
-      // },
       {
         Header: "Supporting links",
         Cell: ({ row }) => (
