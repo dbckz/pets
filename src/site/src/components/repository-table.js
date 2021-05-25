@@ -50,17 +50,17 @@ export default function RepositoryTable() {
               <a
                 href={
                   row.original.pets1 === "Homomorphic Encryption"
-                    ? "/pets/glossary#homomorphic-encryption"
+                    ? "/pets/what-are-pets#homomorphic-encryption"
                     : row.original.pets1 === "Trusted Execution Environment"
-                    ? "/pets/glossary#trusted-execution-environments"
+                    ? "/pets/what-are-pets#trusted-execution-environments"
                     : row.original.pets1 === "Multi-party Computation"
-                    ? "/pets/glossary#multi-party-computation"
+                    ? "/pets/what-are-pets#multi-party-computation"
                     : row.original.pets1 === "Federated Analytics"
-                    ? "/pets/glossary#federated-analytics"
+                    ? "/pets/what-are-pets#federated-analytics"
                     : row.original.pets1 === "Differential Privacy"
-                    ? "/pets/glossary#differential-privacy"
+                    ? "/pets/what-are-pets#differential-privacy"
                     : row.original.pets1 === "De-identification techniques"
-                    ? "/pets/glossary#de-identification-techniques"
+                    ? "/pets/what-are-pets#de-identification-techniques"
                     : null
                 }
               >
@@ -71,17 +71,17 @@ export default function RepositoryTable() {
               <a
                 href={
                   row.original.pets2 === "Homomorphic Encryption"
-                    ? "/pets/glossary#homomorphic-encryption"
+                    ? "/pets/what-are-pets#homomorphic-encryption"
                     : row.original.pets2 === "Trusted Execution Environment"
-                    ? "/pets/glossary#trusted-execution-environments"
+                    ? "/pets/what-are-pets#trusted-execution-environments"
                     : row.original.pets2 === "Multi-party Computation"
-                    ? "/pets/glossary#multi-party-computation"
+                    ? "/pets/what-are-pets#multi-party-computation"
                     : row.original.pets2 === "Federated Analytics"
-                    ? "/pets/glossary#federated-analytics"
+                    ? "/pets/what-are-pets#federated-analytics"
                     : row.original.pets2 === "Differential Privacy"
-                    ? "/pets/glossary#differential-privacy"
+                    ? "/pets/what-are-pets#differential-privacy"
                     : row.original.pets2 === "De-identification techniques"
-                    ? "/pets/glossary#de-identification-techniques"
+                    ? "/pets/what-are-pets#de-identification-techniques"
                     : null
                 }
               >
@@ -92,17 +92,17 @@ export default function RepositoryTable() {
               <a
                 href={
                   row.original.pets3 === "Homomorphic Encryption"
-                    ? "/pets/glossary#homomorphic-encryption"
+                    ? "/pets/what-are-pets#homomorphic-encryption"
                     : row.original.pets3 === "Trusted Execution Environment"
-                    ? "/pets/glossary#trusted-execution-environments"
+                    ? "/pets/what-are-pets#trusted-execution-environments"
                     : row.original.pets3 === "Multi-party Computation"
-                    ? "/pets/glossary#multi-party-computation"
+                    ? "/pets/what-are-pets#multi-party-computation"
                     : row.original.pets3 === "Federated Analytics"
-                    ? "/pets/glossary#federated-analytics"
+                    ? "/pets/what-are-pets#federated-analytics"
                     : row.original.pets3 === "Differential Privacy"
-                    ? "/pets/glossary#differential-privacy"
+                    ? "/pets/what-are-pets#differential-privacy"
                     : row.original.pets3 === "De-identification techniques"
-                    ? "/pets/glossary#de-identification-techniques"
+                    ? "/pets/what-are-pets#de-identification-techniques"
                     : null
                 }
               >

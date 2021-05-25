@@ -74,7 +74,8 @@ function getHierarchicalData() {
                                               "You should consider trusted execution environments. Click for further information.",
                                             link:
                                               "/pets/trusted-execution-environments", // annoyingly there's some dodgy path stuff that means prod and dev links need to be changed here manually. Technical debt!
-                                            // link: "trusted-execution-environments",
+                                            // link:
+                                            //   "/trusted-execution-environments",
                                             children: [],
                                           },
                                         ],
@@ -90,10 +91,10 @@ function getHierarchicalData() {
                                             name: "RESULT",
                                             type: "Organism",
                                             description:
-                                              "Homomorphic encryption. Click for further information.",
+                                              "You should consider homomorphic encryption. Click for further information.",
                                             link:
                                               "/pets/homomorphic-encryption", // annoyingly there's some dodgy path stuff that means prod and dev links need to be changed here manually. Technical debt!
-                                            // link: "/homomorphic-encryption"
+                                            // link: "/homomorphic-encryption",
                                             children: [],
                                           },
                                         ],

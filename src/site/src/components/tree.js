@@ -69,6 +69,7 @@ export default function Tree(props) {
           // location.href = "https://www.yahoo.com";
         }
       })
+      .setMinScale(0.5)
       .initialize()
 
     // Override the core update method,
@@ -80,6 +81,15 @@ export default function Tree(props) {
     }
 
     updateTreeClasses(treePlugin)
+
+    treePlugin.getZoomListener().scaleTo(treePlugin.getSvg(), 1.3)
+    treePlugin
+      .getZoomListener()
+      .translateTo(
+        treePlugin.getSvg(),
+        treePlugin.getWidthWithoutMargins() / 2,
+        treePlugin.getHeightWithoutMargins() / 2
+      )
   }, [props.data])
 
   return <div id="visualisation"></div>
