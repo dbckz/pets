@@ -3,7 +3,6 @@
 <url> <loc>https://dbckz.github.io/pets/pets/</loc> <changefreq>daily</changefreq> <priority>0.7</priority> </url>
 <url> <loc>https://dbckz.github.io/pets/pets/additional-resources/</loc> <changefreq>daily</changefreq> <priority>0.7</priority> </url>
 <url> <loc>https://dbckz.github.io/pets/pets/adoption-guide/</loc> <changefreq>daily</changefreq> <priority>0.7</priority> </url>
-<url> <loc>https://dbckz.github.io/pets/pets/background/</loc> <changefreq>daily</changefreq> <priority>0.7</priority> </url>
 <url> <loc>https://dbckz.github.io/pets/pets/cookie-policy/</loc> <changefreq>daily</changefreq> <priority>0.7</priority> </url>
 <url> <loc>https://dbckz.github.io/pets/pets/data-minimisation/</loc> <changefreq>daily</changefreq> <priority>0.7</priority> </url>
 <url> <loc>https://dbckz.github.io/pets/pets/data-sharing-agreement/</loc> <changefreq>daily</changefreq> <priority>0.7</priority> </url>
@@ -12,10 +11,11 @@
 <url> <loc>https://dbckz.github.io/pets/pets/federated-analytics/</loc> <changefreq>daily</changefreq> <priority>0.7</priority> </url>
 <url> <loc>https://dbckz.github.io/pets/pets/federated-learning/</loc> <changefreq>daily</changefreq> <priority>0.7</priority> </url>
 <url> <loc>https://dbckz.github.io/pets/pets/future-work/</loc> <changefreq>daily</changefreq> <priority>0.7</priority> </url>
-<url> <loc>https://dbckz.github.io/pets/pets/glossary/</loc> <changefreq>daily</changefreq> <priority>0.7</priority> </url>
 <url> <loc>https://dbckz.github.io/pets/pets/homomorphic-encryption/</loc> <changefreq>daily</changefreq> <priority>0.7</priority> </url>
 <url> <loc>https://dbckz.github.io/pets/pets/multi-party-computation/</loc> <changefreq>daily</changefreq> <priority>0.7</priority> </url>
+<url> <loc>https://dbckz.github.io/pets/pets/opportunities/</loc> <changefreq>daily</changefreq> <priority>0.7</priority> </url>
 <url> <loc>https://dbckz.github.io/pets/pets/privacy-notice/</loc> <changefreq>daily</changefreq> <priority>0.7</priority> </url>
 <url> <loc>https://dbckz.github.io/pets/pets/repository/</loc> <changefreq>daily</changefreq> <priority>0.7</priority> </url>
 <url> <loc>https://dbckz.github.io/pets/pets/trusted-execution-environments/</loc> <changefreq>daily</changefreq> <priority>0.7</priority> </url>
+<url> <loc>https://dbckz.github.io/pets/pets/what-are-pets/</loc> <changefreq>daily</changefreq> <priority>0.7</priority> </url>
 </urlset>
